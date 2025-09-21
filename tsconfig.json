@@ -1,0 +1,61 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src", // where your source files are
+    "outDir": "./dist", // where to put compiled files
+
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    "module": "CommonJS", // compile into which module system for js (ESM, CommonJS, UMD, etc.)
+    "target": "ES2020", // compile into which version of js (ES3, ES5, ES6/ES2015, ES2020, ESNext, etc.)
+    "types": [], // which type definitions to include (see below)
+    "esModuleInterop": true, // to use import express from 'express'
+   
+    // For nodejs:
+    // "lib": ["esnext"],
+    // "types": ["node"],
+    // and npm install -D @types/node
+
+    // Other Outputs
+    "sourceMap": true, // create source map files for debugging
+    "declaration": true, // create .d.ts files from .ts files
+    "declarationMap": true, // create source map files for .d.ts files
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true, // add 'undefined' to a type when accessed using an index
+    "exactOptionalPropertyTypes": true, // treat optional property types as written, rather than adding 'undefined'
+
+    // Style Options
+    // "noImplicitReturns": true,
+    // "noImplicitOverride": true,
+    // "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    // "noFallthroughCasesInSwitch": true,
+    // "noPropertyAccessFromIndexSignature": true,
+
+    // Recommended Options
+    "strict": true,
+    "jsx": "react-jsx",
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+
+    "skipLibCheck": true
+  },
+  "include": ["src"], // which folders to include for compilation
+  "exclude": ["node_modules", "dist"] // which folders to exclude for compilation
+}
+
+// {
+//   "compilerOptions": {
+//     "target": "ES2020", // complie into which version of js
+//     "module": "CommonJS", // complie into for node.js
+//     "rootDir": "src",
+//     "outDir": "dist",
+//     "esModuleInterop": true, // to use import express from 'express'
+//     "strict": true, // for strict type checking
+//     "skipLibCheck": true // to skip type checking of declaration files
+//   }
+// }
+
